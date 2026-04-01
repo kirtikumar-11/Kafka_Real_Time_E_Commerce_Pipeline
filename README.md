@@ -15,10 +15,10 @@ A complete real-time data streaming pipeline for an e-commerce platform. This pr
 
 ```mermaid
 graph LR
-    A[Event Generator<br/>(Python/Faker)] -->|JSON Events| B(Apache Kafka)
-    B -->|Subscribe| C[Apache Spark<br/>Streaming]
-    C -->|Window Aggregations| D[(PostgreSQL)]
-    D -->|Query Data| E[Apache Superset<br/>Dashboard]
+    A["Event Generator<br/>(Python/Faker)"] -->|JSON Events| B("Apache Kafka")
+    B -->|Subscribe| C["Apache Spark<br/>Streaming"]
+    C -->|Window Aggregations| D[("PostgreSQL")]
+    D -->|Query Data| E["Apache Superset<br/>Dashboard"]
 ```
 
 1. **Producer**: A Python script generates mock e-commerce events and sends them to a Kafka topic.
